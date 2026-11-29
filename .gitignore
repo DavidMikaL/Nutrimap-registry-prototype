@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Databases built from the source files, and SQLite's side files (journal, WAL)
+*.db
+*.db-*
+*.sqlite*
+
+# Source files and imported guesses: large, and they come from their publishers
+data/*
+!data/README.md
+
+# No data belongs in this repository, wherever it lands
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.zip
+*.sql
+!src/nutrimap_registry_prototype/schema.sql
+
+# Local secrets
+.env
